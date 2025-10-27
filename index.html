@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🎬 Movie Ticket Booking System</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="header-content">
+                <h1>🎬 Movie Ticket Booking System</h1>
+                <p class="subtitle">Full Stack DSA Mini Project - Data Structures & API Integration</p>
+            </div>
+            <button id="themeToggle" class="theme-toggle" aria-label="Toggle dark mode">
+                <span class="theme-icon">🌙</span>
+            </button>
+        </header>
+
+        <!-- Movie Search Section -->
+        <div class="movie-search-section">
+            <div class="search-container">
+                <input type="text" id="movieInput" placeholder="Search for a movie (e.g., Inception, Avatar, Interstellar)..." />
+                <button id="searchBtn" class="btn btn-primary">🔍 Search Movie</button>
+            </div>
+        </div>
+
+        <!-- Movie Details Card -->
+        <div id="movieCard" class="movie-card hidden">
+            <div class="movie-poster">
+                <img id="moviePoster" src="" alt="Movie Poster">
+            </div>
+            <div class="movie-details">
+                <h2 id="movieTitle"></h2>
+                <div class="movie-meta">
+                    <span class="meta-item">
+                        <strong>📅 Year:</strong> <span id="movieYear"></span>
+                    </span>
+                    <span class="meta-item">
+                        <strong>⏱️ Runtime:</strong> <span id="movieRuntime"></span>
+                    </span>
+                    <span class="meta-item">
+                        <strong>🎭 Genre:</strong> <span id="movieGenre"></span>
+                    </span>
+                </div>
+                <div class="rating-container">
+                    <div class="rating">
+                        <strong>⭐ IMDb Rating:</strong> <span id="movieRating"></span>
+                    </div>
+                </div>
+                <div class="movie-plot">
+                    <strong>📖 Plot:</strong>
+                    <p id="moviePlot"></p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Seat Booking Section -->
+        <div class="booking-section">
+            <h2>🎟️ Select Your Seats</h2>
+            <p class="booking-info">Click on seats to select or deselect. Green = Available, Blue = Selected, Red = Booked</p>
+            
+            <!-- Theatre Selection -->
+            <div class="theatre-selection">
+                <label for="theatreSelect">🏛️ Choose Theatre:</label>
+                <select id="theatreSelect" class="theatre-dropdown">
+                    <!-- Options populated by JavaScript -->
+                </select>
+            </div>
+            
+            <!-- Seat Availability Counter -->
+            <div class="seat-counter">
+                <div class="counter-item">
+                    <span class="counter-value" id="totalSeats">25</span>
+                    <span class="counter-label">Total Seats</span>
+                </div>
+                <div class="counter-item">
+                    <span class="counter-value" id="availableSeats">25</span>
+                    <span class="counter-label">Available</span>
+                </div>
+                <div class="counter-item">
+                    <span class="counter-value" id="bookedSeats">0</span>
+                    <span class="counter-label">Booked</span>
+                </div>
+            </div>
+            
+            <div class="screen">
+                <div class="screen-label">🎬 SCREEN 🎬</div>
+            </div>
+
+            <div class="seats-grid" id="seatsGrid">
+                <!-- Seats will be generated dynamically by JavaScript -->
+            </div>
+
+            <div class="seat-legend">
+                <div class="legend-item">
+                    <span class="legend-box available"></span> Available
+                </div>
+                <div class="legend-item">
+                    <span class="legend-box selected"></span> Selected
+                </div>
+                <div class="legend-item">
+                    <span class="legend-box booked"></span> Booked
+                </div>
+            </div>
+
+            <div class="booking-actions">
+                <button id="bookBtn" class="btn btn-success">✅ Book Selected</button>
+                <button id="cancelBtn" class="btn btn-danger">❌ Cancel Selected</button>
+                <button id="resetBtn" class="btn btn-secondary">🔄 Reset All</button>
+            </div>
+
+            <div id="messageArea" class="message-area"></div>
+
+            <!-- Ticket Summary -->
+            <div id="ticketSummary" class="ticket-summary hidden">
+                <h3>🎫 Ticket Summary</h3>
+                <div class="summary-content">
+                    <div class="summary-row">
+                        <span class="summary-label">🏛️ Theatre:</span>
+                        <span class="summary-value" id="theatreName">PVR Cinemas, Phoenix Mall</span>
+                    </div>
+                    <div class="summary-row">
+                        <span class="summary-label">🪑 Selected Seats:</span>
+                        <span class="summary-value" id="selectedSeatsCount">0</span>
+                    </div>
+                    <div class="summary-row">
+                        <span class="summary-label">📍 Seat Numbers:</span>
+                        <span class="summary-value" id="seatNumbers">None</span>
+                    </div>
+                    <div class="summary-row price-row">
+                        <span class="summary-label">💰 Price per Seat:</span>
+                        <span class="summary-value">₹200</span>
+                    </div>
+                    <div class="summary-row total-row">
+                        <span class="summary-label">💳 Total Amount:</span>
+                        <span class="summary-value" id="totalPrice">₹0</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Footer -->
+        <footer>
+            <p>Developed by <strong>Kirtan</strong> – 2nd Year IT, VESIT</p>
+            <p class="tech-stack">💻 Tech Stack: C (DSA Backend) | HTML, CSS, JavaScript (Frontend) | OMDb API Integration</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,60 @@
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# VS Code
+.vscode/
+
+# Build artifacts
+*.exe
+*.o
+*.obj
+*.out
+
+# Python / Flask
+venv/
+__pycache__/
+*.pyc
+.env
+
+# Node
+node_modules/
+
+# Logs
+*.log
+.DS_Store
+
+# Replit local cache
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# VS Code
+.vscode/
+
+# Build artifacts
+*.exe
+*.o
+*.obj
+*.out
+
+# Python / Flask
+venv/
+__pycache__/
+*.pyc
+.env
+
+# Node
+node_modules/
+
+# Logs
+*.log
+.DS_Store
+
+# Replit local cache
+.replit.d/
+
+# Local config containing secrets (do NOT commit)
+config.js

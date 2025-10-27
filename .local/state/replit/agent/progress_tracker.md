@@ -1,0 +1,4 @@
+[x] 1. Install the required packages - No packages needed (pure HTML/CSS/JavaScript project)
+[x] 2. Restart the workflow to see if the project is working - Web server already running on port 5000
+[x] 3. Verify the project is working using the screenshot tool - Website loads perfectly with all features
+[x] 4. Inform user the import is completed and they can start building, mark the import as completed using the complete_project_import tool

@@ -1,0 +1,94 @@
+- When a seat is full, the user should be added to a waiting queue.
+- When a seat is cancelled, the next user from the queue gets assigned automatically.
+
+Include clear **printf statements** to show operations happening (like seat booking, queue status, etc.)
+
+---
+
+### 💻 Frontend (HTML/CSS/JS)
+Create a **modern, responsive web interface** that looks professional and engaging.
+
+#### index.html
+- Title: “🎬 Movie Ticket Booking System”
+- Top search bar to enter a movie name.
+- Fetch and display movie details from **OMDb API** (title, year, poster, rating, genre, plot).
+- Show a grid of seats (5x5) using colored buttons:
+- Green = Available
+- Red = Booked
+- Blue = Selected
+- Buttons for:
+- “Book Selected”
+- “Cancel Selected”
+- Below the grid, display a summary message (booking success, seat cancelled, etc.)
+
+---
+
+### 🎨 style.css
+Make the UI **modern, clean, and visually balanced**:
+- Use Google Font “Poppins” or “Inter”
+- Background gradient (light gray to blue)
+- Responsive grid layout for seats
+- Hover animations and color transitions
+- Rounded buttons with shadows
+- Style movie card attractively:
+- Poster on left, details on right
+- Soft shadows and smooth transitions
+- Highlight IMDb rating and genre
+
+Color scheme suggestions:
+- Primary: #2563EB (blue)
+- Success: #22C55E (green)
+- Danger: #EF4444 (red)
+- Background: #F8FAFC (light)
+
+---
+
+### 🧠 script.js
+Implement both **seat booking logic** and **OMDb API integration**:
+1. Movie Search:
+ - Fetch data from `https://www.omdbapi.com/?t=<MOVIE_NAME>&apikey=564727fa`
+ - Display poster, title, rating, genre, runtime, and plot dynamically.
+
+2. Seat Booking:
+ - Render 5×5 grid of seats.
+ - Click to select (blue), toggle selection.
+ - Book button → Marks seats as booked (red).
+ - Cancel button → Frees up seats (green).
+ - Use local array (5×5) in JS to represent seat status.
+
+3. Optional Enhancement:
+ - Highlight recommended seats (middle ones) automatically after movie search (AI-like suggestion).
+
+4. Output message area to show user actions.
+
+---
+
+### 🔗 Integration
+Since C backend and frontend cannot directly connect in Replit:
+- Run `booking.c` separately in Replit console to demonstrate DSA logic.
+- Use the web UI (HTML/JS) to show API integration and seat booking.
+- Mention in comments that in real deployment, backend logic can be integrated via REST APIs.
+
+---
+
+### 🧾 Additional Features
+- Include a simple footer: “Developed by Kirtan – 2nd Year IT, VESIT”
+- Make all components responsive for mobile and desktop.
+- Ensure color accessibility and consistent padding.
+- Add tooltips (hover text) like “Seat 2-4 Available”.
+
+---
+
+### ✅ Deliverables
+- Fully working HTML/CSS/JS frontend with Movie Info API.
+- C backend program running in console.
+- Smooth UI with seat color transitions.
+- Easy to demonstrate both parts during presentation.
+
+---
+
+### 🎓 Academic Relevance
+Clearly mention in comments and code:
+- Backend demonstrates **DSA concepts**.
+- Frontend demonstrates **API integration and UI design**.
+- Together, they represent a **Full Stack DSA Mini Project** suitable for Semester 3/4 IT students.
